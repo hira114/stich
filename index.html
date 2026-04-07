@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LAND Interiors | Personalised Home Interiors</title>
+    <!-- Tailwind CSS v3 CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            purple: '#4A306D',
+                            navy: '#002858',
+                            gray: '#F8F9FA',
+                            text: '#333333'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style data-purpose="typography">
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #333333;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 700;
+        }
+    </style>
+    <style data-purpose="layout-adjustments">
+        .step-overlay {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(4px);
+        }
+
+        .custom-shadow {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- BEGIN: MainHeader -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 md:px-8 flex items-center justify-between h-20">
+            <div class="flex items-center gap-12">
+                
+                <!-- Ids in the navbar a-href and ids in the content should match-->
+                
+                
+                <!-- Logo Placeholder using provided image if relevant, or simple SVG for brand 'LAND' -->
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-10 border-2 border-brand-navy flex items-center justify-center font-bold text-xs">
+                        <img src="./Artboard 22 1.png" alt=""></div>
+                    <span class="font-bold tracking-widest text-brand-navy uppercase text-sm">Land Interiors</span>
+                </div>
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+                    <a class="hover:text-brand-purple transition-colors" href="#">About</a>
+                    <a class="hover:text-brand-purple transition-colors" href="#">Projects</a>
+                    <a class="hover:text-brand-purple transition-colors" href="#">Studio</a>
+                    <a class="hover:text-brand-purple transition-colors" href="#">Blog</a>
+                    <a class="hover:text-brand-purple transition-colors" href="#">Contact</a>
+                </nav>
+            </div>
+            <div class="hidden md:flex items-center gap-4">
+                <button class="text-xs font-semibold text-brand-navy border-b border-brand-navy pb-0.5">Join as Design
+                    Expert</button>
+                <button class="text-xs font-semibold text-brand-navy border-b border-brand-navy pb-0.5">Partner With
+                    Land Interiors</button>
+            </div>
+        </div>
+    </header>
+    <!-- END: MainHeader -->
+    <main>
+        <!-- BEGIN: HeroSection -->
+        <section class="container mx-auto px-4 md:px-8 py-12 md:py-20 flex flex-col lg:flex-row items-center gap-12">
+            <div class="w-full lg:w-3/5">
+                <img alt="Hero Interior" class="w-full h-auto object-cover rounded-sm shadow-xl" src="./image 15.png">
+            </div>
+            <div class="w-full lg:w-2/5 flex flex-col items-center lg:items-start text-center lg:text-left">
+                <h1 class="text-3xl md:text-5xl text-brand-navy leading-tight mb-8">
+                    Get personalised home interiors <br class="hidden md:block" /> <span class="font-extrabold">in just
+                        50 days</span>
+                </h1>
+                <button
+                    class="bg-brand-purple text-white px-8 py-4 rounded-sm text-sm font-bold tracking-wider hover:bg-opacity-90 transition-all uppercase">
+                    Speak with an online consultant
+                </button>
+            </div>
+        </section>
+        <!-- END: HeroSection -->
+        <!-- BEGIN: WhyLandInteriors -->
+        <section class="bg-brand-gray py-16">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-2xl font-bold mb-12">Why LAND Interiors</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <svg class="w-10 h-10 text-brand-purple" fill="none" stroke="currentColor"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                            </svg>
+                        </div>
+                        <p class="text-xs font-semibold uppercase tracking-wide">50 days or we <br /> pay your rent</p>
+                    </div>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <svg class="w-10 h-10 text-brand-purple" fill="none" stroke="currentColor"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                            </svg>
+                        </div>
+                        <p class="text-xs font-semibold uppercase tracking-wide">1500+ happy <br /> customers</p>
+                    </div>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center">
+                            <svg class="w-10 h-10 text-brand-purple" fill="none" stroke="currentColor"
+                                viewbox="0 0 24 24">
+                                <path
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                                    stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+                            </svg>
+                        </div>
+                        <p class="text-xs font-semibold uppercase tracking-wide">300+ design <br /> experts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END: WhyLandInteriors -->
+        <!-- BEGIN: ProcessSection -->
+        <section class="relative py-24 md:py-32 overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img alt="Process Background" class="w-full h-full object-cover" src="./image 16.png" />
+            </div>
+            <div class="container mx-auto px-4 md:px-8 relative z-10">
+                <div class="bg-white/90 backdrop-blur-sm p-8 md:p-16 max-w-lg shadow-2xl">
+                    <h2 class="text-3xl font-bold mb-8 text-brand-navy">Make your dream Interior in <br /><span
+                            class="text-4xl">3 easy steps</span></h2>
+                    <div class="space-y-8">
+                        <div data-purpose="step-item">
+                            <h3
+                                class="text-xl font-bold text-brand-purple mb-2 underline underline-offset-8 decoration-2">
+                                Explore</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">Speak with our certified design experts and
+                                get inspired.</p>
+                        </div>
+                        <div data-purpose="step-item">
+                            <h3
+                                class="text-xl font-bold text-brand-purple mb-2 underline underline-offset-8 decoration-2">
+                                Design</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">Customize the design components and see
+                                your dream home come to life.</p>
+                        </div>
+                        <div data-purpose="step-item">
+                            <h3
+                                class="text-xl font-bold text-brand-purple mb-2 underline underline-offset-8 decoration-2">
+                                Move-in</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">Move into your dream home within 50 days of
+                                design finalisation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END: ProcessSection -->
+        <!-- BEGIN: BlogsSection -->
+        <section class="py-20 container mx-auto px-4 md:px-8">
+            <h2 class="text-3xl font-bold mb-12">Blogs</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Blog Card 1 -->
+                <article class="group">
+                    <div class="aspect-square overflow-hidden mb-4">
+                        <img alt="Modern Interior"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="./image 12.png" />
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Modern Interior</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                        elit, sed do.</p>
+                </article>
+                <!-- Blog Card 2 -->
+                <article class="group">
+                    <div class="aspect-square overflow-hidden mb-4">
+                        <img alt="Exterior Project"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="./image 13.png" />
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Exterior Project</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                        elit, sed do.</p>
+                </article>
+                <!-- Blog Card 3 -->
+                <article class="group">
+                    <div class="aspect-square overflow-hidden mb-4">
+                        <img alt="Grey Beauty"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="./image 14.png" />
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Grey Beauty</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                        elit, sed do.</p>
+                </article>
+                <!-- Blog Card 4 -->
+                <article class="group">
+                    <div class="aspect-square overflow-hidden mb-4">
+                        <img alt="Plantation Interior"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="./image 15.png" />
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Plantation Interior</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Lorem ipsum dolor sit amet, consectetur adipiscing
+                        elit, sed do.</p>
+                </article>
+            </div>
+            <div class="mt-12 text-center">
+                <button
+                    class="bg-brand-purple text-white px-8 py-2.5 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-opacity-90 transition-all">
+                    View All
+                </button>
+            </div>
+        </section>
+        <!-- END: BlogsSection -->
+        <!-- BEGIN: ProjectsSection -->
+        <section class="py-20 container mx-auto px-4 md:px-8">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/2">
+                    <img alt="Projects" class="w-full h-auto rounded-sm"
+                        src="./image 17.png" />
+                </div>
+                <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left">
+                    <h2
+                        class="text-3xl font-bold mb-6 text-brand-navy underline underline-offset-8 decoration-1 decoration-gray-400">
+                        Our Projects</h2>
+                    <p class="text-sm text-gray-600 mb-8 max-w-md">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <button
+                        class="bg-brand-purple text-white px-10 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-opacity-90 transition-all">
+                        View All
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- END: ProjectsSection -->
+        <!-- BEGIN: Testimonials -->
+        <section class="py-20 bg-brand-gray/30">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-4">Our Happy Customers</h2>
+                <p class="text-sm text-gray-500 mb-12 max-w-2xl mx-auto">Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-8 custom-shadow rounded-lg">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img alt="User" class="w-12 h-12 rounded-full object-cover"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgFc9JnrIQEvOg-tecz1PGErMxiD0ILBXo58Bc_YBQDXvlpcwaNZGMQ-3a0h9Y_x1ieEpnQ0vYq9hRRYBlW8mT-n95MHDByd0Zv79A-2oqz_5QQWPPl-y0QaSE1ACcqFLHUh9hO3Ot65hJMQVxCS_x_YlVhATu5FfCMsMfgPvHoDt_w-mHmz3Rx7CyYXUiygVzm1KKdSHsz9rDJRLS9q8LFbBZntAdwyc2cYKF4KXKbMGRsF9Fg8AqmHmlnm9284ffzNK6WUyX9fQO" />
+                            <div class="text-left">
+                                <h4 class="font-bold text-sm">Jess Blender</h4>
+                                <p class="text-[10px] text-gray-400">Lorem ipsum dolor sit amet, consectetur</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-600 italic text-left">"Lorem ipsum dolor sit amet, consectetur
+                            adipiscing elit, sed do eiusmod tempor incididunt."</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white p-8 custom-shadow rounded-lg">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img alt="User" class="w-12 h-12 rounded-full object-cover"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlptPNGJMe8y8scMRLvNNOLWsrQPkgXnKCYeVKV40CZNUe0UBaNJdKufmGTR1e10Dib4IiZ1p8_P1-CnBc7M67JfF-rVRcyvr5-Ri1pWdSb7RXj9i7H_iXF4mXxL1rNmaWIOIMUPPmwXCoP_iCok4z_o4CYDGZswSNWiBvZJtBHh4Nab5NiJe-MpAuG7zZCR_ZuKKKs2Kl7w8_KRBBIG-ytamoCdEVLxd57ptSRNC-QTZGl8oh-rmz3_do_7G7M5Vucoy8EvDp7Kvq" />
+                            <div class="text-left">
+                                <h4 class="font-bold text-sm">John Doe</h4>
+                                <p class="text-[10px] text-gray-400">Lorem ipsum dolor sit amet, consectetur</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-600 italic text-left">"Lorem ipsum dolor sit amet, consectetur
+                            adipiscing elit, sed do eiusmod tempor incididunt."</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white p-8 custom-shadow rounded-lg">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img alt="User" class="w-12 h-12 rounded-full object-cover"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkGQ54UCfG631yLXdXGnvvMoxPkK7H9EWgBCtZZbwYblgTITVFmJTMVSLc8moydSJts-DOBBBX1Z-6GozwMrNC7o3O0MOpiKP9w2uWhhGGbOJEa3BrvlZDfzXgigJV-iyCpvKydWbqNL-tbhxUGQpYKSEjmeDlBZ1azbkQVIMtnWoUi28KofTYZKk8VVxnaGQ1E1K7XuczuGPbr5zrEYjnnt1zhQ6tcI3MhMslDpgE1Q6t0vZQaqfS8fWFJhvpEANWEFzaMa3KE5-q" />
+                            <div class="text-left">
+                                <h4 class="font-bold text-sm">Jane Smith</h4>
+                                <p class="text-[10px] text-gray-400">Lorem ipsum dolor sit amet, consectetur</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-600 italic text-left">"Lorem ipsum dolor sit amet, consectetur
+                            adipiscing elit, sed do eiusmod tempor incididunt."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END: Testimonials -->
+        <!-- BEGIN: LeadForm -->
+        <section class="py-24 container mx-auto px-4 md:px-8 max-w-4xl">
+            <h2 class="text-2xl font-bold mb-10 text-center">Let talk about your Dream home</h2>
+            <form class="flex flex-col md:flex-row gap-6 items-end">
+                <div class="flex-1 w-full">
+                    <input
+                        class="w-full border-0 border-b border-gray-300 focus:ring-0 focus:border-brand-purple py-3 px-0 text-sm placeholder:text-gray-400"
+                        placeholder="Name" type="text" />
+                </div>
+                <div class="flex-1 w-full">
+                    <input
+                        class="w-full border-0 border-b border-gray-300 focus:ring-0 focus:border-brand-purple py-3 px-0 text-sm placeholder:text-gray-400"
+                        placeholder="Phone | Email" type="text" />
+                </div>
+                <button
+                    class="bg-brand-purple text-white px-12 py-3 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-opacity-90 transition-all md:w-auto w-full"
+                    type="submit">
+                    Send
+                </button>
+            </form>
+        </section>
+        <!-- END: LeadForm -->
+    </main>
+    <!-- BEGIN: Footer -->
+    <footer class="bg-brand-gray pt-16 pb-8 border-t border-gray-100">
+        <div class="container mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-1">
+                <div class="flex items-center gap-2 mb-6">
+                    <div
+                        class="w-6 h-8 border-2 border-brand-navy flex items-center justify-center font-bold text-[10px]">
+                        <img src="./Artboard 22 1.png" alt=""></div>
+                    <span class="font-bold tracking-widest text-brand-navy uppercase text-xs">Land Interiors</span>
+                </div>
+                <p class="text-[11px] text-gray-500 leading-relaxed mb-6">
+                    LAND Interiors is a boutique interior design studio based in Bangalore. We specialise in residential
+                    and commercial projects, offering end-to-end design solutions.
+                </p>
+                <div class="flex gap-4">
+                    <a class="text-brand-navy hover:text-brand-purple" href="#"><svg class="w-4 h-4" fill="currentColor"
+                            viewbox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                            </path>
+                        </svg></a>
+                    <a class="text-brand-navy hover:text-brand-purple" href="#"><svg class="w-4 h-4" fill="currentColor"
+                            viewbox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                            </path>
+                        </svg></a>
+                    <a class="text-brand-navy hover:text-brand-purple" href="#"><svg class="w-4 h-4" fill="currentColor"
+                            viewbox="0 0 24 24">
+                            <path
+                                d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
+                            </path>
+                        </svg></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase mb-6">What We Do</h4>
+                <ul class="text-[11px] text-gray-500 space-y-4">
+                    <li><a class="hover:text-brand-purple transition-colors" href="#">Interior Design</a></li>
+                    <li><a class="hover:text-brand-purple transition-colors" href="#">Kitchens</a></li>
+                    <li><a class="hover:text-brand-purple transition-colors" href="#">Living</a></li>
+                    <li><a class="hover:text-brand-purple transition-colors" href="#">Bedrooms</a></li>
+                    <li><a class="hover:text-brand-purple transition-colors" href="#">Dream Home</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase mb-6">Contact</h4>
+                <ul class="text-[11px] text-gray-500 space-y-4">
+                    <li class="flex items-start gap-2">
+                        <span>landinteriors@gmail.com</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span>+91 9988776655</span>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase mb-6">Links</h4>
+                <nav class="flex flex-wrap gap-x-6 gap-y-4 text-[11px] font-semibold text-gray-700">
+                    <a class="hover:text-brand-purple" href="#">About</a>
+                    <a class="hover:text-brand-purple" href="#">Projects</a>
+                    <a class="hover:text-brand-purple" href="#">Studio</a>
+                    <a class="hover:text-brand-purple" href="#">Blog</a>
+                    <a class="hover:text-brand-purple" href="#">Contact</a>
+                </nav>
+            </div>
+        </div>
+        <div
+            class="container mx-auto px-4 md:px-8 border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-[10px] text-gray-400">© 2024 LAND Interiors. All Rights Reserved.</p>
+            <div class="flex gap-4 mt-4 md:mt-0 text-[10px] text-gray-400">
+                <a class="hover:underline" href="#">Privacy Policy</a>
+                <a class="hover:underline" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    <!-- END: Footer -->
+</body>
+
+</html>
